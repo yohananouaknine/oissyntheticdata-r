@@ -1,3 +1,11 @@
+## Resubmission
+
+This is a resubmission. As asked by the CRAN team on 2026-12-05, in the
+Description field of DESCRIPTION the single quotes were removed around the file
+format (JSON, three times) and around the file name (gov_one.R). The single
+quotes are kept around the software names 'Excel' and 'Python' only. The Date
+field was updated. Nothing else changed, and the version is still 3.0.0.
+
 ## Submission
 
 This is a new submission.
