@@ -15,7 +15,7 @@ install.packages("remotes")
 remotes::install_github("yohananouaknine/oissyntheticdata-r")
 ```
 
-The package needs R 4.2 or later and nothing else: it uses base R only and works offline.
+The package needs R 4.2 or later and nothing else: it uses base R only and works offline. It runs fully on-premises, including on a classified network in an isolated, air-gapped environment, with zero egress: the code holds no network call, no telemetry, no licence check and no update check.
 
 ## The four steps
 
@@ -46,7 +46,7 @@ The package needs R 4.2 or later and nothing else: it uses base R only and works
 
 ## Where no package can be installed
 
-On the premises there is often no internet and no permission to install anything. The whole tool is one file, `gov_one.R`, and the package can copy it out:
+On the premises there is often no internet and no permission to install anything: a closed internal environment, cut off from every external network (air-gapped). The whole tool is one file, `gov_one.R`, and the package can copy it out:
 
 ```r
 gov_one_export("path/to/a/folder")     # writes gov_one.R and analysis_template.R

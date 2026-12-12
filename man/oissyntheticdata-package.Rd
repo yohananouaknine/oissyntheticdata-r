@@ -26,7 +26,9 @@ The work has four steps.
 }
 
 The tool is the single file \file{gov_one.R}. It uses base R only and works
-offline. The package ships that file unchanged, and
+offline: it runs fully on the premises, including in an air-gapped
+environment, and makes no network call (zero egress). The package ships that
+file unchanged, and
 \code{\link{gov_one_export}} copies it out, so that it can be carried into a
 place where no package can be installed. There the file is run on its own:
 \command{Rscript gov_one.R}.

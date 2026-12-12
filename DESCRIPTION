@@ -13,10 +13,11 @@ Description: Profiles a folder of 'Excel' and CSV files into aggregate-only
     analysis script a small statistics toolbox. An analysis script can then be
     written on the synthetic files and run unchanged on the confidential files,
     in the place where they are kept. The tool is the single file gov_one.R,
-    which uses base R only and works offline. The package ships that file
-    unchanged and can copy it out, to be carried into a place where no package
-    can be installed. The JSON files are interchangeable with those written
-    by the 'Python' package of the same name.
+    which uses base R only and works offline, on the premises, including in
+    air-gapped environments, with no outgoing network traffic. The package
+    ships that file unchanged and can copy it out, to be carried into a place
+    where no package can be installed. The JSON files are interchangeable with
+    those written by the 'Python' package of the same name.
 License: MIT + file LICENSE
 URL: https://github.com/yohananouaknine/oissyntheticdata-r
 BugReports: https://github.com/yohananouaknine/oissyntheticdata-r/issues
